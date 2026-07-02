@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codexa</title>
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+  <!-- ===== Navbar Section ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <!-- <img src="./img/sLogoP.png" alt="logo"> -->
+      <img src="./img/logo.png" alt="logo">
+    </div>
+
+    <!-- Checkbox Hack -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">
+      <!-- This is the 3-bar hamburger icon -->
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </label>
+
+    <nav class="nav-links">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button id="loginBtn">
+            <img src="./img/logIcon.png" alt="Login Icon">Login
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Master <span>DSA</span> & <span>Generative AI</span></h1>
+      <p>Join our 180-day intensive learning challenge and become an industry-ready developer.
+        Learn Data Structures, Algorithms, and Generative AI with hands-on projects.</p>
+      <a href="#" class="button">Start Learning</a>
+    </div>
+
+    <div class="hero-graphics">
+      <div class="circle"></div>
+      <div class="blob"></div>
+    </div>
+  </section>
+
+  <!-- ===== Courses Section ===== -->
+  <section class="courses" id="courses">
+    <h2 class="section-title">Our Popular Courses</h2>
+    <p class="section-subtitle">Boost your skills with hands-on, structured learning paths.</p>
+
+    <div class="course-container">
+
+      <div class="course-card">
+        <div class="course-img dsa"></div>
+        <h3>DSA Mastery Program</h3>
+        <p>Master Data Structures and Algorithms with 180+ days of structured learning, challenges, and mock interviews.
+        </p>
+        <a href="#" class="course-btn">View Details</a>
+      </div>
+
+      <div class="course-card">
+        <div class="course-img genai"></div>
+        <h3>Generative AI Bootcamp</h3>
+        <p>Learn how to build AI applications using LLMs, ChatGPT, and GenAI APIs with real-world projects.</p>
+        <a href="#" class="course-btn">View Details</a>
+      </div>
+
+      <div class="course-card">
+        <div class="course-img webdev"></div>
+        <h3>Full Stack Web Development</h3>
+        <p>Become a professional developer by learning HTML, CSS, JavaScript, React, Node.js, and MongoDB.</p>
+        <a href="#" class="course-btn">View Details</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Instructor Section ===== -->
+  <section class="instructor" id="about">
+    <h2>Meet Your <span>Instructor</span></h2>
+    <p class="subtitle">
+      Learn from industry experts with real-world experience and proven track records
+    </p>
+
+    <div class="instructor-container">
+      <div class="instructor-img">
+        <img src="./img/professor.jpg" alt="Instructor">
+      </div>
+
+      <div class="instructor-info">
+        <h3>Dhairya Sen <i>🏆</i></h3>
+        <div class="badges">
+          <span class="badge cyan">Founder & Lead Instructor</span>
+          <span class="badge dark">Ex-@Google</span>
+        </div>
+
+        <div class="tags">
+          <span class="tag">IIT Graduate</span>
+          <span class="tag">2 Cr+ Package</span>
+          <span class="tag">Industry Expert</span>
+        </div>
+
+        <p>
+          Heartfelt Problem Solver, Instructor, and Visionary Leader. Got Highest Placement in India of 2 Cr+.
+          Post Graduate from IIT B, GATE-CSE’18 AIR - 102.
+        </p>
+
+        <div class="buttons">
+          <a href="#courses" class="btn primary">Start Learning</a>
+          <a href="#testimonials" class="btn outline">Know More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials Section ===== -->
+  <section class="testimonials" id="testimonials">
+    <h2 class="section-title">What Our Students Say</h2>
+    <p class="section-subtitle">Real feedback from learners who mastered DSA and GenAI with us.</p>
+
+    <div class="testimonial-container">
+
+      <div class="testimonial-card">
+        <div class="student-img">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student">
+        </div>
+        <h3>Rohit Sharma</h3>
+        <p class="role">DSA Learner</p>
+        <p class="review">“This platform helped me understand complex DSA concepts with ease.
+          The structured roadmap and daily practice sessions are simply amazing!”</p>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="student-img">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Student">
+        </div>
+        <h3>Ananya Das</h3>
+        <p class="role">AI Enthusiast</p>
+        <p class="review">“The Generative AI course gave me real project experience with ChatGPT and LLMs.
+          I can now confidently build my own AI-powered apps!”</p>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="student-img">
+          <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Student">
+        </div>
+        <h3>Vivek Kumar</h3>
+        <p class="role">Full Stack Developer</p>
+        <p class="review">“The mentorship and detailed explanations make this one of the best online coding platforms.
+          The UI is smooth, modern, and inspiring!”</p>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===== Contact Section ===== -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">Have questions? We’d love to hear from you.</p>
+
+    <div class="contact-container">
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-contact">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Contact Info</h3>
+        <p><strong>Email:</strong> support@coderarmy.in</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Footer Section ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Brand Info -->
+      <div class="footer-col">
+        <h2 class="footer-logo">Code<span>xa</span></h2>
+        <p>Empowering developers through DSA and Gen AI mastery.
+          Learn, build, and grow your tech career with us.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p><strong>Email:</strong> support@coderarmy.in</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Codexa | Designed with 💙 by <span>Kangkan</span></p>
+    </div>
+  </footer>
+
+
+  <script src="./js/index.js"></script>
+</body>
+</html>

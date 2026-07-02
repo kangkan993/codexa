@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/register.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <form id="registerForm" class="register-box">
+
+            <a href="index.html" class="back-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+
+            <h1>Create Account</h1>
+
+            <p>Join CodeAcademy today</p>
+
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="fullname" placeholder="Full Name">
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email Address">
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="phone" placeholder="Phone Number">
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-circle-user"></i>
+                <input type="text" id="username" placeholder="Username">
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+
+                <input type="password" id="password" placeholder="Password">
+
+                <span class="togglePassword">
+                    <i class="fa-solid fa-eye"></i>
+                </span>
+
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+                <span class="togglePassword">
+                    <i class="fa-solid fa-eye"></i>
+                </span>
+
+            </div>
+
+            <!-- <div class="strength">
+                <div id="strengthBar"></div>
+            </div>
+
+            <p id="strengthText"></p> -->
+
+            <label class="terms">
+
+                <input type="checkbox" id="terms">
+
+                I agree to the
+                <a href="#">Terms & Conditions</a>
+
+            </label>
+
+            <p id="error"></p>
+
+            <button id="registerBtn">
+                Create Account
+            </button>
+
+            <div class="login-link">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <script src="./js/register.js"></script>
+
+</body>
+
+</html>
